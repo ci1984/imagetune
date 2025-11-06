@@ -1,0 +1,29 @@
+{
+  "name": "imagetune",
+  "version": "1.0.0",
+  "description": "在线图片滤镜工具 - 纯前端实现",
+  "main": "index.html",
+  "scripts": {
+    "start": "python3 -m http.server 8000",
+    "dev": "python3 -m http.server 8000"
+  },
+  "keywords": [
+    "image",
+    "filter",
+    "css",
+    "frontend",
+    "javascript",
+    "html5",
+    "图片滤镜"
+  ],
+  "author": "ImageTune Team",
+  "license": "MIT",
+  "homepage": "https://github.com/username/imagetune",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/username/imagetune.git"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}

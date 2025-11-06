@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ImageTune - 在线图片滤镜工具</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>🎨 ImageTune</h1>
+            <p>一键应用专业滤镜效果</p>
+        </header>
+
+        <main class="main-content">
+            <!-- 图片上传区域 -->
+            <section class="upload-section">
+                <div class="upload-area" id="uploadArea">
+                    <div class="upload-placeholder">
+                        <svg class="upload-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                            <path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M17 8l-5-5-5 5M12 3v12"/>
+                        </svg>
+                        <h3>点击或拖拽上传图片</h3>
+                        <p>支持 JPG、PNG 格式</p>
+                        <button class="upload-btn" id="uploadBtn">选择图片</button>
+                        <input type="file" id="fileInput" accept=".jpg,.jpeg,.png" hidden>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 图片预览区域 -->
+            <section class="preview-section" id="previewSection" hidden>
+                <div class="image-container">
+                    <img id="previewImage" alt="预览图片" src="">
+                </div>
+            </section>
+
+            <!-- 滤镜控制面板 -->
+            <section class="filter-panel" id="filterPanel" hidden>
+                <h3>滤镜效果</h3>
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="original">
+                        <span class="filter-icon">🎬</span>
+                        <span class="filter-name">原始</span>
+                    </button>
+                    <button class="filter-btn" data-filter="grayscale">
+                        <span class="filter-icon">⚫</span>
+                        <span class="filter-name">黑白</span>
+                    </button>
+                    <button class="filter-btn" data-filter="sepia">
+                        <span class="filter-icon">🟤</span>
+                        <span class="filter-name">复古</span>
+                    </button>
+                    <button class="filter-btn" data-filter="blur">
+                        <span class="filter-icon">💨</span>
+                        <span class="filter-name">模糊</span>
+                    </button>
+                    <button class="filter-btn" data-filter="high-contrast">
+                        <span class="filter-icon">🔆</span>
+                        <span class="filter-name">高对比度</span>
+                    </button>
+                    <button class="filter-btn reset-btn" id="resetBtn">
+                        <span class="filter-icon">🔄</span>
+                        <span class="filter-name">重置</span>
+                    </button>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <p>© 2024 ImageTune - 纯前端图片滤镜工具</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
